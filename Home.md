@@ -10,9 +10,8 @@
 
 ### [Help]()
 
-
 ## Advanced
 
-[Ajouté sa propre image]()
+### [Ajouté sa propre image]()
 
-[Ajouté une application]()
+### [Ajouté une application]()
