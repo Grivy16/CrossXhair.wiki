@@ -12,6 +12,6 @@
 
 ## Advanced  
 
-### [Add Your Own Image/Application](https://github.com/Grivy16/CrossXhair/wiki/0.3-Add-your-own-image/application)  
+### [Add Your Own Image/Application](https://github.com/Grivy16/CrossXhair/wiki/0.3-Add-your-own-image-application)  
 
 ![Footer](https://github.com/Grivy16/Grivy16/blob/main/Bottom.png)  
