@@ -1,6 +1,6 @@
 ## Language  
-- #### 🟦⬜🟥 FR-fr: https://github.com/Grivy16/CrossXhair/wiki
-- #### ⬛⬛⬛ EN-en: https://github.com/Grivy16/CrossXhair/wiki/Accueil
+- #### 🟦⬜🟥 FR-fr: https://github.com/Grivy16/CrossXhair/wiki/Accueil
+- #### ⬛⬛⬛ EN-en: https://github.com/Grivy16/CrossXhair/wiki
 
 # Welcome to the CrossXhair Wiki  
 
