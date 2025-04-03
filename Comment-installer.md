@@ -16,4 +16,7 @@
    - Faites un **clic droit** sur l’icône de CrossXhair (une petite icône blanche avec une croix rouge).  
 
 ### Félicitations ! 🎉 CrossXhair est maintenant installé sur votre PC.  
+
+![Footer](https://github.com/Grivy16/Grivy16/blob/main/Bottom.png)
+
 Il ne vous reste plus qu’à personnaliser votre crosshair comme bon vous semble !  
