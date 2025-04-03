@@ -7,7 +7,7 @@
 
 ## Basic
 
-### [Comment installer]()
+### [Comment installer](https://github.com/Grivy16/CrossXhair/wiki/Comment-installer)
 
 ### [Help]()
 
